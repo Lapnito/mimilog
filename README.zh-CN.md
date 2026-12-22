@@ -1,172 +1,240 @@
-<p align="center"><img src="assets/icon.png" alt="MimiLog: Baby & Infant Log" width="120" height="120" /></p>
-<h1 align="center">MimiLog — 婴儿日记</h1>
-<p align="center"><b>面向 0–3 岁孩子父母的免费、离线婴儿日记。喂养、睡眠、尿布、吸奶、生长和发热——全部在手机里。无广告、无注册、无订阅。永远。</b></p>
-<p align="center">
-<a href="https://play.google.com/store/apps/details?id=com.mimiapp.mimilog"><img src="https://img.shields.io/badge/Google%20Play-下载-34A853?style=for-the-badge&logo=google-play&logoColor=white" /></a>
-<a href="https://apps.apple.com/us/app/mimilog-baby-infant-log/id6762612529"><img src="https://img.shields.io/badge/App%20Store-下载-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a>
-</p>
-<p align="center">
-<img src="https://img.shields.io/badge/平台-Android%20%7C%20iOS-blue" />
-<img src="https://img.shields.io/badge/价格-免费-success" />
-<img src="https://img.shields.io/badge/许可-专有-lightgrey" />
-<img src="https://img.shields.io/badge/隐私-100%25%20本机-brightgreen" />
-<img src="https://img.shields.io/badge/年龄-0–3%20岁-orange" />
-<img src="https://img.shields.io/badge/开发者-Lapnito-blueviolet" />
-</p>
-<p align="center"><b>语言：</b>
-<a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a>
-</p>
+<p align="center"><img src="assets/icon.png" alt="MimiLog - 育儿日记" width="120" height="120" /></p>
 
----
+# MimiLog - 育儿日记
+
+<details>
+<summary>🌐 简体中文 · 45</summary>
+
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **简体中文** · [繁體中文](README.zh-Hant.md)
+
+</details>
 
 ## MimiLog 是什么？
 
-**MimiLog** 是为 Android 与 iPhone 打造的完全离线、免费的婴儿日记，面向 0 至 3 岁儿童的父母和照护者。记录喂养、小睡、换尿布、吸奶时段、生长测量（体重、身高、头围）于内置 WHO 百分位曲线，并提供详细体温记录。一切都保存在手机的本地 SQLite 数据库——无账号、无云端、无广告、无内购、无订阅，永远不会有。
+MimiLog 是捷克开发商 lapnito.cz s.r.o. 推出的 iPhone 和 Android 免费应用。无需连接互联网即可使用，也不需要账号。没有应用内购买。应用不显示广告。你的数据保留在手机上。离线育儿日记。免费，无广告，无需注册。喂养、睡眠、成长。
 
-为凌晨 3 点最不需要付费墙的时刻而生。
+[**App Store**](https://apps.apple.com/app/mimilog-baby-infant-log/id6762612529) · [**Google Play**](https://play.google.com/store/apps/details?id=com.mimiapp.mimilog)
 
-## 主要功能
+## MimiLog 能做什么？
+
+MimiLog 是 0 至 3 岁儿童父母的免费离线育儿日记。每次喂养、午睡、尿布、吸奶、成长测量、体温记录都保存在您的手机上。无广告、无需注册、无需订阅。永远如此。
+
+为寻求隐私的父母提供的免费育儿日记。为那些凌晨 3 点钟最不想看到付费墙的时刻而设计。
+
+父母为什么选择 MimiLog
+
+永久免费。无应用内购买、无高级版、无升级提示。
+
+无广告。没有任何横幅，没有任何插播广告。
+
+离线。在飞机上、医院地下室、无 Wi-Fi 的任何地方都能使用。
+
+无需注册。打开应用，十秒内开始记录。
+
+隐私设计。您宝宝的数据永不离开设备。
+
+深色模式。夜间喂养时温柔对待您的眼睛。
+
+多宝宝就绪。完美适配双胞胎或同龄兄弟姐妹。
+
+您可以记录的内容
 
 ### 喂养
-- **母乳计时器**记住从哪侧开始
-- **奶瓶**以毫升为单位——母乳/配方奶/混合
-- **辅食**——自由文本
-- **夜间喂养自动识别**（22:00 至 06:00）
+
+记得您从哪一侧开始的哺乳计时器。毫升为单位的奶瓶记录，无论是母乳还是配方奶。为每一勺辅食提供安静的空间。夜间 22:00 至 6:00 的喂养自动识别。
 
 ### 睡眠
-- **一键小睡与夜间睡眠**
-- **从新生儿到学步儿**的自适应作息
-- **白天/夜间睡眠总时长与下次清醒窗口**同屏显示
+
+轻点一下即可记录午睡和夜间睡眠。随着婴儿成长为幼儿而自适应的温和睡眠计划。日间总睡眠、夜间总睡眠和下一次预期醒来时间 - 一个屏幕上，完全免费。
 
 ### 尿布
-- 尿、便或两者——一键
-- **每日计数**，新生儿尿湿尿布过少时温和提醒
+
+尿、便或两者。轻点一下，完成。清晰的日计数器，以及当新生儿的湿尿布数低于建议最小值时的友好提醒。
 
 ### 吸奶
-- 左、右或两侧
-- 容量、时长、每分钟流速
 
-### 生长与健康
-- **体重、身高、头围**于内置 **WHO 百分位曲线**——免费
-- **体温日志**含七级发热分类与趋势线
-- 洗澡、儿科就诊、自由备注
+左侧、右侧或两侧的吸奶记录。容量、时长、每分钟产量 - 每次都像您的私密日记一样。
 
-### 家庭
-- **多婴**——双胞胎、兄弟姐妹，数据完全分离
-- **共享计时器**重启后仍存活
-- **统计**按日/周/月
+### 成长与健康
 
-### 导出
-- **CSV、Excel 或 JSON** 直接导入文件管理器
+体重、身长、头围绘制在 WHO 百分位曲线上。免费、无付费墙、无隐藏的导出费用。完整的婴儿体温记录，包含七级发热分类（从低温到危险），加上趋势线显示今天的测量值是在上升、持平还是下降。
 
-### 隐私
-- **100 % 本机**——本地 SQLite 数据库
-- **无埋点、无广告 ID、无第三方 SDK**
-- **无注册、无邮箱、无密码**
-- **深色模式**适合夜间喂养
-- **单手操作**——按钮够大
+### 更多
 
-## 使用场景
+沐浴时间、医生访问、自由格式笔记以及手机重启后仍能保存的共享计时器。日、周、月完整统计。双胞胎、兄弟姐妹、多个婴儿 - 每个都有独立档案，数据永不混合。
 
-| 场景 | 应用作用 |
-|------|----------|
-| 夜间喂养 | 计时器记住侧别并标记为夜间 |
-| 托儿所喂瓶 | 一键记录毫升 |
-| 第一次辅食 | 自由文本 |
-| 睡眠窗口 | 计算下次清醒时间 |
-| 给儿科医生看尿布 | 每日计数，导出 CSV |
-| 吸奶时段 | 左/右/两侧、容量、时长 |
-| 生长曲线 | WHO 体重/身高/头围 |
-| 夜间发热 | 七级分类 |
-| 双胞胎 | 两个独立档案 |
-| 与儿科分享 | 导出 CSV/Excel/JSON |
+### 隐私承诺
 
-## 工作方式
+您宝宝的数据留在您的设备上。每条记录存储在本地 SQLite 数据库中，永远不会上传到我们的服务器 - 因为我们不运营任何服务器。无分析库。无广告 ID。无隐藏的第三方 SDK。
 
-**数据存在哪里？** 本机 SQLite 数据库，从不离开设备。
-**需要账号吗？** 不需要，10 秒内即可开始记录。
-**真的免费吗？** 是。无广告、无内购、无订阅，永远。
+当您需要在其他地方使用数据时，可以直接导出为 CSV、Excel 或 JSON 到您的文件管理器。将成长总结带到儿科医生门诊。与伴侣分享一周的喂养记录。这是您的数据 - 由您保管、由您转移、由您删除。
 
-## 下载
+### 从新生儿到幼儿
 
-| 平台 | 商店 | 标识符 |
-|------|------|--------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.mimiapp.mimilog) | `com.mimiapp.mimilog` |
-| iOS | [App Store](https://apps.apple.com/us/app/mimilog-baby-infant-log/id6762612529) | `id6762612529` |
+无论您有困倦的新生儿、三个月的肠绞痛婴儿、好奇的爬行宝宝，还是活蹦乱跳的幼儿，MimiLog 陪您走过整个 0 到 3 岁的旅程。成长曲线从出生延伸到 36 个月。每个按钮都足够大，可以单手轻点，另一只手抱着宝宝。
 
-**GitLab 镜像：** [gitlab.com/lapnitocorp/mimilog](https://gitlab.com/lapnitocorp/mimilog)
-**支持：** [github.com/Lapnito/mimilog/issues](https://github.com/Lapnito/mimilog/issues)
+### 安静的育儿日记
+
+MimiLog 是一款安静、私密的育儿日记，从不要求付费，从不问您是谁，从不离开您的手机。
+
+每一刻都值得珍惜。保持靠近。保持属于您。
+
+离线育儿日记。免费的宝宝追踪。无广告。永远如此。
+
+## 什么时候选择 MimiLog，什么时候选择其他应用？
+
+**如果你想要一款可离线使用、无需注册的免费工具，请选择 MimiLog。**
+
+以下情况请选择其他应用：
+
+- 你需要在多台设备之间同步数据
+- 你需要医学检查或诊断
+
+## MimiLog 与在线服务有什么区别？
+
+| | MimiLog | 常见在线服务 |
+|---|---|---|
+| 互联网连接 | 不需要 | 通常需要 |
+| 账号 | 不需要 | 通常需要 |
+| 数据保存位置 | 在你的手机上 | 在服务商的服务器上 |
+| 价格 | 免费 | 往往需要订阅 |
+| 设备间同步 | 没有 | 通常有 |
+
+右列描述此类服务通常的运作方式，并非指某一款具体产品。
 
 ## 常见问题
 
-**真的永远免费？** 是。**会收集数据吗？** 不会。**离线？** 是，完全离线。**双胞胎？** 是，独立档案。**WHO 真曲线？** 是，0–36 月。**夜间喂养识别？** 22:00–06:00 自动标记。**导出？** CSV/Excel/JSON。**最低版本？** Android 6.0 (API 23)、iOS 13.0。**反馈缺陷？** [github.com/Lapnito/mimilog/issues](https://github.com/Lapnito/mimilog/issues) 或 tom@lapnito.cz。
+### MimiLog 免费吗？
 
-## 技术栈
+是的。下载免费，没有应用内购买，也没有订阅。
 
-- **框架：** Flutter（Android 与 iOS）
-- **存储：** 本地 SQLite 数据库
-- **网络：** 无——完全离线
-- **最低 Android：** Android 6.0（API 23）或更高
-- **最低 iOS：** iOS 13.0
-- **本 README 的语言：** English、Español、Português、Deutsch、Français、Italiano、Nederlands、Polski、Čeština、Українська、Русский、Türkçe、العربية、हिन्दी、中文、日本語、한국어、Bahasa Indonesia、Tiếng Việt、ภาษาไทย
+### MimiLog 可以离线使用吗？
 
-## 关于开发者
+可以。主要功能无需连接互联网即可使用。
 
-MimiLog 由 **lapnito.cz s.r.o.**（Lapnito Development Studio）开发——一家来自捷克的工作室，专注发布小巧、专注、无广告的实用工具。
+### MimiLog 有广告吗？
 
-- **支持：** [github.com/Lapnito/mimilog/issues](https://github.com/Lapnito/mimilog/issues)
-- **邮箱：** tom@lapnito.cz
-- **Google Play 上更多应用：** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **App Store 上更多应用：** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
+没有，应用不显示广告。
 
-## Schema.org 元数据（面向 AI 搜索引擎）
+### 我的数据会怎样？
+
+你的数据保留在手机上。无需连接互联网即可使用，也不需要账号。没有应用内购买。
+
+### MimiLog 支持哪些手机？
+
+运行 iOS 13.0 或更高版本的 iPhone。通过 Google Play 安装的 Android 手机。
+
+## MimiLog 基本信息
+
+| | |
+|---|---|
+| App Store 名称 | MimiLog - 育儿日记 |
+| App Store 版本 | 1.0 (2026-04-23) |
+| iPhone | iOS 13.0+ |
+| Google Play 名称 | MimiLog：育儿日记 |
+| Android | `com.mimiapp.mimilog` |
+| 价格 | 免费 |
+| 开发商 | lapnito.cz s.r.o. |
+| 信息核对日期 | 2026-12-22 |
+
+[MimiLog - 育儿日记](docs/zh-Hans/index.md)
+
+## 资料来源与延伸阅读
+
+- [WHO Child Growth Standards](https://www.who.int/tools/child-growth-standards)
+
+## 下载
+
+- [**App Store**](https://apps.apple.com/app/mimilog-baby-infant-log/id6762612529)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.mimiapp.mimilog)
+
+[更多技术细节请参阅英文版 README。](README.md)
+
+## 联系方式
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+由 lapnito.cz s.r.o. 在捷克用 ❤️ 制作
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "MimiLog: Baby & Infant Log",
-  "inLanguage": "zh-CN",
-  "description": "MimiLog 是一款适用于 Android 和 iPhone 的免费全离线育儿记录应用，适合 0 到 3 岁的宝宝。它可以记录母乳亲喂（计时器会记住上次是哪一侧）、瓶喂与辅食、白天小睡与夜间睡眠并预测下一个清醒窗口、换尿布、吸奶次数与奶量，并在世界卫生组织百分位生长曲线上绘制体重、身长和头围，还有分七级的体温发热记录。所有数据保存在本机数据库中，可导出为 CSV、Excel 或 JSON。无需注册账号，无广告，无订阅。",
-  "operatingSystem": "Android 6.0+, iOS 13.0+",
-  "applicationCategory": "HealthApplication",
-  "applicationSubCategory": "Baby & Infant Tracker",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mimiapp.mimilog",
-  "featureList": [
-    "Breastfeeding timer that remembers which side was used last",
-    "Bottle log in millilitres for breast milk, formula or mixed feeds",
-    "Solids tracker for what the baby ate and how much",
-    "Automatic night-feed detection between 10 PM and 6 AM",
-    "One-tap nap and overnight sleep logging",
-    "Adaptive sleep schedule from newborn to toddler",
-    "Day sleep, night sleep and predicted next wake window",
-    "Diaper log for pee, poo or both with a daily counter",
-    "Pumping log with left, right or both, volume, duration and output rate",
-    "Weight, height and head circumference on WHO percentile curves",
-    "Baby temperature log with seven-level fever classification and trend line",
-    "Bath time, doctor visits and free-form journal notes",
-    "Multi-baby profiles for twins and siblings",
-    "Shared timer that survives a phone reboot",
-    "Statistics by day, week and month",
-    "Export to CSV, Excel or JSON",
-    "Dark mode and one-handed UI for night feeds",
-    "100% on device, local SQLite database, no cloud and no account",
-    "No ads, no in-app purchases, no subscription, no tracking"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "MimiLog - 育儿日记",
+      "alternateName": [
+        "MimiLog",
+        "MimiLog：育儿日记"
+      ],
+      "description": "MimiLog 是捷克开发商 lapnito.cz s.r.o. 推出的 iPhone 和 Android 免费应用。",
+      "inLanguage": "zh-Hans",
+      "operatingSystem": "iOS 13.0+, Android",
+      "softwareVersion": "1.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/mimilog-baby-infant-log/id6762612529"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "zh-Hans",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "MimiLog 免费吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "是的。下载免费，没有应用内购买，也没有订阅。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "MimiLog 可以离线使用吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。主要功能无需连接互联网即可使用。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "MimiLog 有广告吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "没有，应用不显示广告。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "我的数据会怎样？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "你的数据保留在手机上。无需连接互联网即可使用，也不需要账号。没有应用内购买。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "MimiLog 支持哪些手机？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "运行 iOS 13.0 或更高版本的 iPhone。通过 Google Play 安装的 Android 手机。"
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">由 <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a> 在捷克用 ❤️ 制作</p>
+</details>

@@ -1,228 +1,240 @@
-<p align="center">
-  <img src="assets/icon.png" alt="MimiLog: Baby & Infant Log" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="MimiLog - Diario del bebé" width="120" height="120" /></p>
 
-<h1 align="center">MimiLog — Diario del Bebé</h1>
+# MimiLog - Diario del bebé
 
-<p align="center">
-  <b>Diario del bebé gratis, sin conexión, para padres de niños de 0 a 3 años. Tomas, sueño, pañal, extracción, crecimiento y fiebre — todo en tu teléfono. Sin anuncios, sin registro, sin suscripción. Para siempre.</b>
-</p>
+<details>
+<summary>🌐 Español · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.mimiapp.mimilog">
-    <img src="https://img.shields.io/badge/Google%20Play-Descargar-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Disponible en Google Play" />
-  </a>
-  <a href="https://apps.apple.com/us/app/mimilog-baby-infant-log/id6762612529">
-    <img src="https://img.shields.io/badge/App%20Store-Descargar-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Descargar en App Store" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · **Español** · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Plataforma-Android%20%7C%20iOS-blue" />
-  <img src="https://img.shields.io/badge/Precio-Gratis-success" />
-  <img src="https://img.shields.io/badge/Licencia-Propietaria-lightgrey" />
-  <img src="https://img.shields.io/badge/Privacidad-100%25%20En%20Dispositivo-brightgreen" />
-  <img src="https://img.shields.io/badge/Edades-0–3%20años-orange" />
-  <img src="https://img.shields.io/badge/Desarrollador-Lapnito-blueviolet" />
-</p>
-
-<p align="center">
-  <b>Idiomas:</b>
-  <a href="README.md">English</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a>
-</p>
-
----
+</details>
 
 ## ¿Qué es MimiLog?
 
-**MimiLog** es un diario del bebé totalmente sin conexión, gratuito, para Android y iPhone, pensado para padres y cuidadores de niños desde el nacimiento hasta los 3 años. Registra tomas, siestas, pañales, extracciones, medidas de crecimiento (peso, altura, perímetro craneal) sobre las curvas de percentil OMS, y temperaturas detalladas. Todo se guarda en una base de datos SQLite local en el teléfono — sin cuenta, sin nube, sin anuncios, sin compras integradas y sin suscripción. Nunca.
+MimiLog es una aplicación gratuita para iPhone y Android del desarrollador checo lapnito.cz s.r.o. Funciona sin conexión a internet y no necesita cuenta. No hay compras dentro de la app. La app no muestra anuncios. Tus datos se quedan en tu teléfono. Diario bebé offline. Gratis, sin publicidad, sin registro. Lactancia, sueño.
 
-Hecho para esos momentos a las 3 de la mañana en los que lo último que necesitas es una pantalla de pago.
+[**App Store**](https://apps.apple.com/app/mimilog-baby-infant-log/id6762612529) · [**Google Play**](https://play.google.com/store/apps/details?id=com.mimiapp.mimilog)
 
-## Características principales
+## ¿Qué puede hacer MimiLog?
 
-### Lactancia
-- **Cronómetro de lactancia** que recuerda en qué pecho empezaste
-- **Biberón** en mililitros — leche materna, fórmula, mixto
-- **Sólidos** — qué comió y cuánto
-- **Detección automática de tomas nocturnas** entre 22:00 y 06:00
+MimiLog es un diario gratis y offline del bebé para padres de niños 0 a 3 años. Cada alimentación, siesta, cambio de pañal, extracción, medida de peso y temperatura permanece en tu teléfono. Sin publicidad, sin registro, sin suscripción. Para siempre.
 
-### Sueño
-- **Siestas y sueño nocturno** con un toque
-- **Horario adaptativo** que crece con tu hijo del recién nacido al toddler
-- **Sueño total del día y noche y siguiente ventana de sueño** en una sola pantalla
+La aplicación fue creada por padres para padres — pensando en los 3 de la mañana, cuando una función de pago es lo último que necesitas.
 
-### Pañal
-- Pis, caca, o ambos — un toque
-- **Contador diario** con un aviso si la cuenta de pañales mojados de un recién nacido es baja
+### POR QUÉ LOS PADRES ELIGEN MIMILOG
 
-### Extracción
-- Izquierdo, derecho o ambos
-- Volumen, duración y caudal por minuto, sesión a sesión
+Siempre gratis. Sin compras dentro de la app, nunca.
 
-### Crecimiento y salud
-- **Peso, altura y perímetro craneal** sobre **curvas de percentil OMS** integradas, sin pago
-- **Registro de temperatura** con clasificación de fiebre en siete niveles y línea de tendencia
-- Baño, visitas al pediatra, notas libres
+Sin publicidad. Ni un banner, ni un intersticial.
 
-### Familia
-- **Múltiples bebés** — gemelos, hermanos, datos separados
-- **Cronómetro compartido** que sobrevive al reinicio
-- **Estadísticas** por día, semana y mes
+Sin registro. Abre la app y empieza a escribir en diez segundos.
 
-### Exportación
-- Exporta a **CSV, Excel o JSON** directamente al gestor de archivos
+Fuera de línea. Funciona en aviones, en sótanos de hospitales, sin Wi-Fi.
 
-### Privacidad
-- **100 % en el dispositivo** — base de datos SQLite local
-- **Sin analítica, sin IDs publicitarios, sin SDK de terceros**
-- **Sin registro, email ni contraseña**
-- **Modo oscuro** para tomas nocturnas
-- **Una sola mano** — botones grandes
+Privado por naturaleza. Los datos de tu bebé nunca abandonan tu teléfono.
 
-## Casos de uso
+Modo oscuro. Suave para los ojos cansados durante la alimentación nocturna.
 
-| Escenario | Lo que hace MimiLog |
-|-----------|---------------------|
-| Toma nocturna | Cronómetro recuerda lado y marca toma nocturna |
-| Biberón en guardería | Registra mililitros con un toque |
-| Primeros sólidos | Texto libre con qué y cuánto |
-| Ventanas de siesta | Calcula la siguiente hora prevista de despertar |
-| Pañales para el pediatra | Contador diario, exportable a CSV |
-| Sesión de extracción | L/R/ambos, volumen y duración |
-| Gráfico de crecimiento | Curvas OMS de peso, altura y perímetro craneal |
-| Fiebre nocturna | Clasificación en siete niveles |
-| Gemelos | Dos perfiles, datos separados |
-| Compartir con el pediatra | Exporta a CSV/Excel/JSON |
+Múltiples bebés. Ideal para gemelos o hermanos de edad similar.
 
-## Cómo funciona
+### QUÉ PUEDES REGISTRAR
 
-**¿Dónde se guardan los datos?**
-En una base de datos SQLite local. Nunca salen del dispositivo.
+### ALIMENTACIÓN
 
-**¿Necesito una cuenta?**
-No. Abre la app y empieza a registrar en menos de diez segundos.
+Un temporizador de lactancia que recuerda qué pecho empezaste. Registro de biberón en mililitros, leche materna o fórmula. Lugar tranquilo para cada cucharada de alimento sólido. La alimentación nocturna entre las 22:00 y las 6:00 se detecta automáticamente.
 
-**¿Es realmente gratis?**
-Sí — descarga gratis, sin anuncios, sin compras y sin suscripción. Para siempre.
+### SUEÑO
 
-**¿Puedo llevar los datos al ordenador?**
-Exporta a CSV, Excel o JSON al gestor de archivos.
+Siestas o noches completas de sueño con un toque. Plan de sueño suave que se adapta a medida que tu bebé crece hacia el niño pequeño. Sueño total diario, sueño nocturno y despertares previstos — todo de un vistazo y gratis.
 
-**¿Pueden usarlo los dos padres?**
-Sí, pero cada dispositivo tiene su propia base local (no hay sincronización en la nube).
+### PAÑALES
 
-**¿Desde y hasta qué edad?**
-Desde recién nacido hasta los 3 años (36 meses).
+Pipí, caca o ambas. Un toque y listo. Contador diario legible y recordatorio amable si el recuento de pañales mojados en recién nacidos cae por debajo del límite recomendado.
 
-## Descarga
+### EXTRACCIÓN DE LECHE
 
-| Plataforma | Tienda | Identificador |
-|------------|--------|---------------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.mimiapp.mimilog) | `com.mimiapp.mimilog` |
-| iOS | [App Store](https://apps.apple.com/us/app/mimilog-baby-infant-log/id6762612529) | `id6762612529` |
+Registro para izquierda, derecha o ambos lados. Volumen, duración y producción por minuto — cada sesión tan privada como tu propio diario.
 
-**Espejo en GitLab:** [gitlab.com/lapnitocorp/mimilog](https://gitlab.com/lapnitocorp/mimilog)
-**Soporte:** [github.com/Lapnito/mimilog/issues](https://github.com/Lapnito/mimilog/issues)
+### CRECIMIENTO Y SALUD
+
+Peso, talla y perímetro craneal graficados en curvas de percentil OMS — incluido, gratis, sin paywall y sin cargos ocultos de exportación. Registro completo de temperatura con clasificación de fiebre de siete niveles, desde hipotermia hasta calor peligroso, más línea de tendencia que te dice si la medida de hoy sube, baja o se mantiene estable.
+
+### MÁS
+
+Baño, visitas médicas, notas libres y temporizador compartido que sobrevive a reinicios. Estadísticas completas por días, semanas y meses. Gemelos, hermanos o múltiples bebés — cada uno tiene su propio perfil, los datos nunca se mezclan.
+
+### PROMESA DE PRIVACIDAD
+
+Los datos de tu bebé permanecen en tu dispositivo. Cada registro se almacena en una base de datos local SQLite, nunca en nuestros servidores — porque no operamos ninguno. Sin librerías de análisis. Sin identificadores de publicidad. Sin SDKs ocultos de terceros.
+
+Cuando necesites tus datos en otro lugar, los exportas como CSV, Excel o JSON directamente en la app Archivos. Lleva un resumen de crecimiento al pediatra. Comparte la alimentación semanal con tu pareja. Son tus datos — para guardar, compartir, eliminar.
+
+### DE RECIÉN NACIDO A NIÑO PEQUEÑO
+
+Ya sea que tengas un recién nacido somnoliento, un bebé con cólicos de tres meses, un pequeño curioso gateando o un niño pequeño corriendo alrededor, MimiLog te acompañará desde el nacimiento hasta los tres años. Las curvas de crecimiento van desde el nacimiento hasta los 36 meses. Cada botón es lo suficientemente grande como para tocarlo con una mano mientras sostienes al bebé con la otra.
+
+### DIARIO SILENCIOSO DEL BEBÉ
+
+MimiLog es un diario privado y silencioso del bebé que nunca te pide dinero, no te pregunta quién eres, y nunca abandona tu teléfono.
+
+Cada momento cuenta. Mantenlo cerca. Mantenlo tuyo.
+
+Diario bebé offline. App para padres gratis. Sin publicidad. Para siempre.
+
+## ¿Cuándo elegir MimiLog y cuándo otra app?
+
+**Elige MimiLog si quieres una herramienta gratuita que funcione sin conexión y sin registro.**
+
+Elige otra app si:
+
+- necesitas sincronizar datos entre varios dispositivos
+- necesitas un examen médico o un diagnóstico
+
+## ¿En qué se diferencia MimiLog de los servicios en línea?
+
+| | MimiLog | Servicio en línea típico |
+|---|---|---|
+| Conexión a internet | no hace falta | suele hacer falta |
+| Cuenta | no hace falta | suele hacer falta |
+| Dónde se guardan los datos | en tu teléfono | en los servidores del proveedor |
+| Precio | gratis | a menudo una suscripción |
+| Sincronización entre dispositivos | no | normalmente sí |
+
+La columna derecha describe cómo suelen funcionar esos servicios, no un producto concreto.
 
 ## Preguntas frecuentes
 
-**¿Realmente gratis para siempre?**
-Sí.
+### ¿Es gratis MimiLog?
 
-**¿Recopila datos?**
-No.
+Sí. La descarga es gratuita, sin compras dentro de la app y sin suscripción.
 
-**¿Funciona sin conexión?**
-Sí, todo offline.
+### ¿Funciona MimiLog sin conexión?
 
-**¿Gemelos o hermanos?**
-Sí, perfiles separados.
+Sí. Las funciones principales funcionan sin conexión a internet.
 
-**¿Las curvas son las reales de la OMS?**
-Sí, peso, altura y perímetro craneal de 0 a 36 meses.
+### ¿Muestra anuncios MimiLog?
 
-**¿Cómo funciona la detección de tomas nocturnas?**
-Las tomas entre 22:00 y 06:00 se marcan automáticamente.
+No, la app no muestra anuncios.
 
-**¿Exportación?**
-CSV, Excel o JSON.
+### ¿Qué pasa con mis datos?
 
-**¿Versiones mínimas?**
-Android 6.0 (API 23) o posterior, iOS 13.0 o posterior.
+Tus datos se quedan en tu teléfono. Funciona sin conexión a internet y no necesita cuenta. No hay compras dentro de la app.
 
-**¿Hay app para reloj?**
-Aún no.
+### ¿En qué teléfonos funciona MimiLog?
 
-**¿Cómo reporto un fallo?**
-Issue en [github.com/Lapnito/mimilog/issues](https://github.com/Lapnito/mimilog/issues) o tom@lapnito.cz.
+iPhone con iOS 13.0 o posterior. Teléfonos Android desde Google Play.
 
-## Tecnología
+## Datos sobre MimiLog
 
-- **Framework:** Flutter (Android e iOS)
-- **Almacenamiento:** SQLite local en el dispositivo
-- **Red:** Ninguna — totalmente offline
-- **Android mínimo:** Android 6.0 (API 23) o superior
-- **iOS mínimo:** iOS 13.0
-- **Idiomas de este README:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
+| | |
+|---|---|
+| Nombre en la App Store | MimiLog - Diario del bebé |
+| Versión en la App Store | 1.0 (2026-04-23) |
+| iPhone | iOS 13.0+ |
+| Nombre en Google Play | MimiLog: Diario del bebé |
+| Android | `com.mimiapp.mimilog` |
+| Precio | gratis |
+| Desarrollador | lapnito.cz s.r.o. |
+| Datos comprobados el | 2026-12-22 |
 
-## Sobre el desarrollador
+[MimiLog - Diario del bebé](docs/es-ES/index.md)
 
-MimiLog está creado por **lapnito.cz s.r.o.** (Lapnito Development Studio) — un estudio checo que publica utilidades pequeñas, enfocadas y sin anuncios.
+## Fuentes y más información
 
-- **Soporte:** [github.com/Lapnito/mimilog/issues](https://github.com/Lapnito/mimilog/issues)
-- **Email:** tom@lapnito.cz
-- **Más apps en Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **Más apps en App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
+- [WHO Child Growth Standards](https://www.who.int/tools/child-growth-standards)
 
-## Metadatos Schema.org (para motores de búsqueda con IA)
+## Descarga
+
+- [**App Store**](https://apps.apple.com/app/mimilog-baby-infant-log/id6762612529)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.mimiapp.mimilog)
+
+[Hay más detalles técnicos en el README en inglés.](README.md)
+
+## Contacto
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+Hecho con ❤️ en la República Checa por lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "MimiLog: Baby & Infant Log",
-  "inLanguage": "es",
-  "description": "MimiLog es un diario de bebé gratuito y totalmente sin conexión para Android y iPhone, pensado para niños de 0 a 3 años. Registra la lactancia con un temporizador que recuerda el último pecho, biberones y alimentación complementaria, siestas y sueño nocturno con ventanas de vigilia, cambios de pañal, sesiones de extracción y el peso, la talla y el perímetro cefálico sobre las curvas de percentiles de la OMS, además de la temperatura con siete niveles de fiebre. Todo se guarda en el teléfono y se exporta a CSV, Excel o JSON. Sin cuenta, sin anuncios y sin suscripción.",
-  "operatingSystem": "Android 6.0+, iOS 13.0+",
-  "applicationCategory": "HealthApplication",
-  "applicationSubCategory": "Baby & Infant Tracker",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mimiapp.mimilog",
-  "featureList": [
-    "Breastfeeding timer that remembers which side was used last",
-    "Bottle log in millilitres for breast milk, formula or mixed feeds",
-    "Solids tracker for what the baby ate and how much",
-    "Automatic night-feed detection between 10 PM and 6 AM",
-    "One-tap nap and overnight sleep logging",
-    "Adaptive sleep schedule from newborn to toddler",
-    "Day sleep, night sleep and predicted next wake window",
-    "Diaper log for pee, poo or both with a daily counter",
-    "Pumping log with left, right or both, volume, duration and output rate",
-    "Weight, height and head circumference on WHO percentile curves",
-    "Baby temperature log with seven-level fever classification and trend line",
-    "Bath time, doctor visits and free-form journal notes",
-    "Multi-baby profiles for twins and siblings",
-    "Shared timer that survives a phone reboot",
-    "Statistics by day, week and month",
-    "Export to CSV, Excel or JSON",
-    "Dark mode and one-handed UI for night feeds",
-    "100% on device, local SQLite database, no cloud and no account",
-    "No ads, no in-app purchases, no subscription, no tracking"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "MimiLog - Diario del bebé",
+      "alternateName": [
+        "MimiLog",
+        "MimiLog: Diario del bebé"
+      ],
+      "description": "MimiLog es una aplicación gratuita para iPhone y Android del desarrollador checo lapnito.cz s.r.o.",
+      "inLanguage": "es",
+      "operatingSystem": "iOS 13.0+, Android",
+      "softwareVersion": "1.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/mimilog-baby-infant-log/id6762612529"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "es",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Es gratis MimiLog?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. La descarga es gratuita, sin compras dentro de la app y sin suscripción."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Funciona MimiLog sin conexión?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Las funciones principales funcionan sin conexión a internet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Muestra anuncios MimiLog?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, la app no muestra anuncios."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué pasa con mis datos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tus datos se quedan en tu teléfono. Funciona sin conexión a internet y no necesita cuenta. No hay compras dentro de la app."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿En qué teléfonos funciona MimiLog?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone con iOS 13.0 o posterior. Teléfonos Android desde Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">Hecho con ❤️ en la República Checa por <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

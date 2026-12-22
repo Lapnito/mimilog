@@ -1,12 +1,11 @@
-# MimiLog: Baby & Infant Log
+# MimiLog: Baby & Infant Log documentation
 
-A free offline baby diary for ages 0–3 covering feeding, sleep, diapers, pumping, growth and temperature. No account or ads.
+MimiLog is a free app for iPhone and Android by the Czech developer lapnito.cz s.r.o. It works without an internet connection and needs no account. There are no in-app purchases. The app shows no ads. Your data stays on your phone. Offline baby diary. Free forever, no ads, no signup. Feeding, sleep, growth.
 
-- Google Play: https://play.google.com/store/apps/details?id=com.mimiapp.mimilog
-- App Store: https://apps.apple.com/us/app/mimilog-baby-infant-log/id6762612529
-- Package: `com.mimiapp.mimilog`
-- Developer: lapnito.cz s.r.o.
-
-MimiLog does not replace professional medical advice. Data does not sync automatically between devices.
-
-[English documentation](../en/index.md)
+- [Overview](../en/index.md)
+- [Facts](../en/facts.md)
+- [Features](../en/features.md)
+- [Guide](../en/guide.md)
+- [Privacy](../en/privacy.md)
+- [Limitations](../en/limitations.md)
+- [README](../../README.md)

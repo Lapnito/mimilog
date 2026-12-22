@@ -1,16 +1,240 @@
-# MimiLog: Baby & Infant Log
+<p align="center"><img src="assets/icon.png" alt="MimiLog - مذكرات الطفل" width="120" height="120" /></p>
 
-<div dir="rtl">
-مفكرة أطفال مجانية تعمل دون اتصال للأعمار من 0 إلى 3 سنوات، للرضاعة والنوم والحفاضات والشفط والنمو والحرارة، من دون حساب أو إعلانات.
+# MimiLog - مذكرات الطفل
 
-- Google Play: https://play.google.com/store/apps/details?id=com.mimiapp.mimilog
-- App Store: https://apps.apple.com/us/app/mimilog-baby-infant-log/id6762612529
-- Package: `com.mimiapp.mimilog`
-- Developer: lapnito.cz s.r.o.
+<details>
+<summary>🌐 العربية · 45</summary>
 
-See the English master documentation for detailed verified facts and limitations.
-</div>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · **العربية** · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-[English documentation](../en/index.md)
+</details>
 
-[Documentation index](docs/ar/index.md)
+## ما هو MimiLog؟
+
+MimiLog تطبيق مجاني على iPhone وAndroid من المطوّر التشيكي lapnito.cz s.r.o. يعمل دون اتصال بالإنترنت ولا يحتاج إلى حساب. لا توجد مشتريات داخل التطبيق. لا يعرض التطبيق إعلانات. تبقى بياناتك على هاتفك. مذكرات الطفل بدون اتصال. مجاني وآمن وبدون تسجيل. رضاعة ونوم ونمو.
+
+[**App Store**](https://apps.apple.com/app/mimilog-baby-infant-log/id6762612529) · [**Google Play**](https://play.google.com/store/apps/details?id=com.mimiapp.mimilog)
+
+## ماذا يستطيع MimiLog أن يفعل؟
+
+MimiLog هي مذكرات طفل مجانية بدون اتصال للآباء والأمهات الذين لديهم أطفال من سن 0 إلى 3 سنوات. كل رضاعة ونوم يومي وتغيير حفاض وشفط وقياس نمو وقراءة حرارة تبقى في هاتفك. بدون إعلانات وبدون تسجيل وبدون اشتراك. للأبد.
+
+تم بناء التطبيق من قبل الآباء والأمهات للآباء والأمهات — مع التفكير في تلك الساعات الثلاث صباحًا عندما تكون الميزة المدفوعة آخر ما تريده.
+
+### لماذا يختار الآباء والأمهات MimiLog
+
+مجاني للأبد. لا عمليات شراء في التطبيق، لا ميزات علاوة، لا شاشات بيع إضافي.
+
+لا إعلانات. لا لافتة واحدة، لا فاصل واحد.
+
+بدون اتصال. يعمل في الطائرة، في قبو المستشفى، في كل مكان بدون Wi-Fi.
+
+بدون تسجيل. افتح التطبيق وابدأ الكتابة في غضون عشر ثوان.
+
+خصوصية بالتصميم. لا تترك بيانات طفلك أبدًا جهازك.
+
+الوضع الداكن. لطيف على العيون أثناء الرضاعة الليلية.
+
+أطفال متعددون. مثالي للتوائم أو الإخوة والأخوات بالقرب من العمر.
+
+ما يمكنك تسجيله
+
+### الرضاعة
+
+مؤقت الرضاعة الطبيعية الذي يتذكر الثدي الذي بدأت به. تسجيل الزجاجة بالملليتر، حليب الأم أو حليب صناعي. مكان هادئ لكل ملعقة من الطعام الصلب. يتم اكتشاف الرضاعات الليلية بين الساعة 22:00 و 6:00 تلقائيًا.
+
+### النوم
+
+قيلولة ونوم ليلي بلمسة واحدة. جدول نوم لطيف يتكيف مع نمو طفلك. إجمالي نوم اليوم والنوم الليلي والاستيقاظ التالي المتوقع — كل هذا بنظرة واحدة ومجاني.
+
+### الحفاضات
+
+التبول أو التبرز أو كليهما. لمسة واحدة وانتهى الأمر. عداد يومي نظيف وتذكير لطيف إذا انخفض عدد الحفاضات الرطبة للمولود الجديد عن الحد الموصى به.
+
+### شفط الحليب
+
+تسجيل الشفط للجانب الأيسر أو الأيمن أو كليهما. الحجم والمدة والإنتاج في الدقيقة — كل جلسة خاصة مثل يومياتك الشخصية.
+
+### النمو والصحة
+
+الوزن والطول ومحيط الرأس على منحنيات النسبة المئوية لمنظمة الصحة العالمية — مدمجة ومجانية بدون paywall وبدون رسوم تصدير مخفية. سجل درجة حرارة الطفل الكامل مع تصنيف حمى سباعي المستويات، من انخفاض درجة الحرارة إلى درجة خطيرة، بالإضافة إلى خط اتجاه يظهر ما إذا كانت قراءة اليوم ترتفع أو تنخفض أو تبقى مستقرة.
+
+### أكثر
+
+وقت الاستحمام وزيارات الطبيب والملاحظات الحرة ومؤقت مشترك يتحمل إعادة تشغيل الهاتف. إحصائيات كاملة حسب اليوم والأسبوع والشهر. التوائم والإخوة والأطفال المتعددون — لكل منهم ملفه الخاص، والبيانات لا تختلط أبدًا.
+
+### وعد الخصوصية
+
+بيانات طفلك تبقى على جهازك. تُخزّن كل إدخالة في قاعدة بيانات محلية SQLite، وليس على خوادمنا — لأننا لا نشغّل أي منها. لا مكتبات تحليلات. لا معرفات إعلانات. لا أدوات تطوير برامج خفية من طرف ثالث.
+
+عندما تريد بيانات في مكان آخر، تُصدّرها كـ CSV أو Excel أو JSON مباشرة إلى مدير الملفات. أحمل ملخص النمو إلى موعد طبيب الأطفال. شارك أسبوع الرضاعة مع شريكك. إنها بيانتك — لك الاحتفاظ بها، لك نقلها، لك حذفها.
+
+### من المواليد الجدد إلى الأطفال الصغار
+
+سواء كان لديك مولود نعسان، أو طفل يعاني من المغص في الشهر الثالث، أو زاحف فضولي، أو طفل يركض، فإن MimiLog ستأخذك في الرحلة كاملة من الولادة إلى ثلاث سنوات. تمتد منحنيات النمو من الولادة إلى 36 شهرًا. كل زر كبير بما يكفي للضغط عليه بيد واحدة بينما اليد الأخرى ممتلئة بالطفل.
+
+### مذكرات الطفل الهادئة
+
+MimiLog هي مذكرات طفل هادئة وخاصة لا تطلب المال أبدًا، ولا تسأل من أنت، ولا تترك هاتفك أبدًا.
+
+كل لحظة مهمة. احتفظ بها قريبة. احتفظ بها لنفسك.
+
+مذكرات الطفل بدون اتصال. تطبيق تتبع مجاني للأطفال. بدون إعلانات. للأبد.
+
+## متى تختار MimiLog ومتى تختار تطبيقًا آخر؟
+
+**اختر MimiLog إذا أردت أداة مجانية تعمل دون اتصال ودون تسجيل.**
+
+اختر تطبيقًا آخر إذا:
+
+- كنت تحتاج إلى مزامنة البيانات بين عدة أجهزة
+- كنت تحتاج إلى فحص طبي أو تشخيص
+
+## كيف يختلف MimiLog عن الخدمات عبر الإنترنت؟
+
+| | MimiLog | خدمة إنترنت معتادة |
+|---|---|---|
+| الاتصال بالإنترنت | غير مطلوب | مطلوب عادةً |
+| الحساب | غير مطلوب | مطلوب عادةً |
+| مكان حفظ البيانات | على هاتفك | على خوادم المزوّد |
+| السعر | مجاني | غالبًا اشتراك |
+| المزامنة بين الأجهزة | لا | عادةً نعم |
+
+يصف العمود الثاني طريقة العمل المعتادة لهذه الخدمات، وليس منتجًا بعينه.
+
+## الأسئلة الشائعة
+
+### هل MimiLog مجاني؟
+
+نعم. التنزيل مجاني، دون مشتريات داخل التطبيق ودون اشتراك.
+
+### هل يعمل MimiLog دون اتصال؟
+
+نعم. تعمل الوظائف الأساسية دون اتصال بالإنترنت.
+
+### هل يعرض MimiLog إعلانات؟
+
+لا، لا يعرض التطبيق إعلانات.
+
+### ماذا يحدث لبياناتي؟
+
+تبقى بياناتك على هاتفك. يعمل دون اتصال بالإنترنت ولا يحتاج إلى حساب. لا توجد مشتريات داخل التطبيق.
+
+### على أي هواتف يعمل MimiLog؟
+
+iPhone بنظام iOS 13.0 أو أحدث. هواتف Android عبر Google Play.
+
+## حقائق عن MimiLog
+
+| | |
+|---|---|
+| الاسم في App Store | MimiLog - مذكرات الطفل |
+| الإصدار في App Store | 1.0 (2026-04-23) |
+| iPhone | iOS 13.0+ |
+| الاسم في Google Play | MimiLog: مذكرات الطفل |
+| Android | `com.mimiapp.mimilog` |
+| السعر | مجاني |
+| المطوّر | lapnito.cz s.r.o. |
+| تاريخ التحقق من الحقائق | 2026-12-22 |
+
+[MimiLog - مذكرات الطفل](docs/ar/index.md)
+
+## المصادر وقراءة إضافية
+
+- [WHO Child Growth Standards](https://www.who.int/tools/child-growth-standards)
+
+## التنزيل
+
+- [**App Store**](https://apps.apple.com/app/mimilog-baby-infant-log/id6762612529)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.mimiapp.mimilog)
+
+[توجد تفاصيل تقنية إضافية في ملف README بالإنجليزية.](README.md)
+
+## التواصل
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+صُنع بـ ❤️ في التشيك من lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "MimiLog - مذكرات الطفل",
+      "alternateName": [
+        "MimiLog",
+        "MimiLog: مذكرات الطفل"
+      ],
+      "description": "MimiLog تطبيق مجاني على iPhone وAndroid من المطوّر التشيكي lapnito.cz s.r.o.",
+      "inLanguage": "ar",
+      "operatingSystem": "iOS 13.0+, Android",
+      "softwareVersion": "1.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/mimilog-baby-infant-log/id6762612529"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ar",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "هل MimiLog مجاني؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. التنزيل مجاني، دون مشتريات داخل التطبيق ودون اشتراك."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يعمل MimiLog دون اتصال؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. تعمل الوظائف الأساسية دون اتصال بالإنترنت."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يعرض MimiLog إعلانات؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا، لا يعرض التطبيق إعلانات."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ماذا يحدث لبياناتي؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "تبقى بياناتك على هاتفك. يعمل دون اتصال بالإنترنت ولا يحتاج إلى حساب. لا توجد مشتريات داخل التطبيق."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "على أي هواتف يعمل MimiLog؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone بنظام iOS 13.0 أو أحدث. هواتف Android عبر Google Play."
+          }
+        }
+      ]
+    }
+  ]
+}
+```
+
+</details>

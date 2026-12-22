@@ -1,16 +1,240 @@
-# MimiLog: Baby & Infant Log
+<p align="center"><img src="assets/icon.png" alt="MimiLog — Baby &amp; Infant Log" width="120" height="120" /></p>
 
-<div dir="rtl">
-0–3 سال کے بچوں کے لیے خوراک، نیند، ڈائپر، پمپنگ، نشوونما اور درجہ حرارت کی مفت آف لائن ڈائری۔ اکاؤنٹ یا اشتہارات نہیں۔
+# MimiLog — Baby & Infant Log
 
-- Google Play: https://play.google.com/store/apps/details?id=com.mimiapp.mimilog
-- App Store: https://apps.apple.com/us/app/mimilog-baby-infant-log/id6762612529
-- Package: `com.mimiapp.mimilog`
-- Developer: lapnito.cz s.r.o.
+<details>
+<summary>🌐 اردو · 45</summary>
 
-See the English master documentation for detailed verified facts and limitations.
-</div>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · **اردو** · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-[English documentation](../en/index.md)
+</details>
 
-[Documentation index](docs/ur/index.md)
+## MimiLog کیا ہے؟
+
+MimiLog چیک ڈویلپر lapnito.cz s.r.o. کی iPhone اور Android کے لیے ایک مفت ایپ ہے۔ یہ انٹرنیٹ کنکشن کے بغیر چلتی ہے اور اکاؤنٹ کی ضرورت نہیں۔ ایپ میں کوئی خریداری نہیں۔ ایپ اشتہارات نہیں دکھاتی۔ آپ کا ڈیٹا آپ کے فون پر رہتا ہے۔ آف لائن بچے کی ڈائری۔ ہمیشہ کے لیے مفت، کوئی اشتہار نہیں، کوئی سائن اپ نہیں۔ کھانا کھلانا، نیند، ترقی۔.
+
+[**App Store**](https://apps.apple.com/app/mimilog-baby-infant-log/id6762612529) · [**Google Play**](https://play.google.com/store/apps/details?id=com.mimiapp.mimilog)
+
+## MimiLog کیا کر سکتی ہے؟
+
+MimiLog 0 سے 3 سال کے بچوں کے والدین کے لیے ایک مفت، آف لائن بیبی ڈائری ہے۔ ہر کھانا کھلانا، جھپکی، ڈائپر، پمپ، نمو کی پیمائش اور بخار پڑھنا آپ کے فون پر رہتا ہے۔ کوئی اشتہار نہیں، کوئی سائن اپ نہیں، کوئی رکنیت نہیں۔ ہمیشہ کے لیے۔
+
+3am کے لمحات کے لیے بنایا گیا ہے جب آپ کو آخری چیز کی ضرورت ہے ایک پے وال۔
+
+### والدین MIMILOG کا انتخاب کیوں کرتے ہیں۔
+
+ہمیشہ کے لیے مفت۔ کوئی درون ایپ خریداری نہیں، کوئی پریمیم ٹائر نہیں، کوئی اپ سیل اسکرین نہیں۔
+
+کوئی اشتہار نہیں۔ ایک بھی بینر نہیں، ایک بھی انٹرسٹیشل نہیں۔
+
+آف لائن - پہلے۔ ہوائی جہاز پر، ہسپتال کے تہہ خانے میں، کہیں بھی وائی فائی کے بغیر کام کرتا ہے۔
+
+کوئی سائن اپ نہیں۔ ایپ کھولیں اور دس سیکنڈ میں لاگ ان کرنا شروع کریں۔
+
+ڈیزائن کے لحاظ سے نجی۔ آپ کے بچے کا ڈیٹا آپ کے آلے سے کبھی نہیں نکلتا ہے۔
+
+ڈارک موڈ۔ رات کو کھانا کھلانے کے دوران اپنی آنکھوں پر مہربانی کریں۔
+
+کثیر بچہ۔ جڑواں بچوں یا عمر کے قریب بہن بھائیوں کے لیے بہترین۔
+
+آپ کیا لاگ ان کر سکتے ہیں۔
+
+### کھانا کھلانا
+
+ایک بریسٹ فیڈنگ ٹائمر جو یاد رکھتا ہے کہ آپ نے کس طرف سے آغاز کیا تھا۔ ملی لیٹر میں ایک بوتل لاگ، چاہے وہ ماں کا دودھ ہو یا فارمولا۔ ہر چمچ ٹھوس کے لئے ایک پرسکون جگہ۔ رات 10pm اور 6am کے درمیان نائٹ فیڈز کا خود بخود پتہ چل جاتا ہے۔
+
+### سونا
+
+ایک بار کی جھپکی اور رات بھر کی نیند۔ ایک نرم نیند کا شیڈول جو آپ کے شیر خوار کے چھوٹے بچے میں بڑھنے کے ساتھ ہی ڈھل جاتا ہے۔ کل دن کی نیند، کل رات کی نیند اور اگلی پیشین گوئی شدہ ویک ونڈو - سب ایک اسکرین پر، مفت۔
+
+### ڈائپر
+
+پیشاب، پو، یا دونوں۔ ایک ٹیپ، ہو گیا۔ اگر آپ کے نوزائیدہ کے گیلے ڈائپر کی گنتی تجویز کردہ کم از کم سے کم ہوجاتی ہے تو روزانہ صاف ستھرا کاؤنٹر اور ایک قسم کا جھکاؤ۔
+
+### پمپنگ
+
+بائیں، دائیں یا دونوں اطراف کے لیے پمپ لاگ۔ حجم، دورانیہ اور آؤٹ پٹ کی شرح فی منٹ، سیشن بہ سیشن، آپ کی اپنی ڈائری کی طرح نجی۔
+
+### ترقی اور صحت
+
+وزن، اونچائی اور سر کا طواف WHO پرسنٹائل منحنی خطوط پر بنایا گیا ہے، بلٹ ان، مفت، کوئی پے وال نہیں، کوئی پوشیدہ ایکسپورٹ فیس۔ سات درجے کے بخار کی درجہ بندی کے ساتھ بچوں کے درجہ حرارت کا ایک مکمل لاگ، ہائپوتھرمیا سے لے کر خطرناک تک، نیز ایک ٹرینڈ لائن جو یہ ظاہر کرتی ہے کہ آیا آج کی پڑھائی بڑھ رہی ہے، مستحکم ہے یا گر رہی ہے۔
+
+### مزید
+
+غسل کا وقت، ڈاکٹر سے ملاقاتیں، فری فارم جرنل نوٹس اور ایک مشترکہ ٹائمر جو فون ریبوٹ سے بچ جاتا ہے۔ دن، ہفتے اور مہینے کے لحاظ سے مکمل اعدادوشمار۔ جڑواں بچے، بہن بھائی اور ایک سے زیادہ بچے، جن میں سے ہر ایک کا الگ پروفائل ہوتا ہے، سختی سے الگ رکھا جاتا ہے۔
+
+### رازداری کا وعدہ
+
+آپ کے بچے کا ڈیٹا آپ کے آلے پر رہتا ہے۔ ہر اندراج مقامی SQLite ڈیٹا بیس میں رہتا ہے، ہمارے سرورز پر کبھی نہیں، کیونکہ ہم کوئی نہیں چلاتے۔ کوئی تجزیاتی لائبریریاں نہیں ہیں۔ کوئی اشتہاری شناخت کنندہ نہیں۔ کوئی پوشیدہ فریق ثالث SDKs نہیں ہے۔
+
+جب آپ اپنا ڈیٹا کہیں اور چاہتے ہیں، تو اسے CSV، Excel یا JSON کے بطور براہ راست اپنے ڈیوائس کے فائل مینیجر کو ایکسپورٹ کریں۔ اطفال کے ماہر کے دورے پر ترقی کا خلاصہ لے جائیں۔ اپنے ساتھی کے ساتھ ایک ہفتہ کی فیڈ شیئر کریں۔ یہ آپ کا ڈیٹا ہے، آپ کا رکھنا ہے، آپ کا منتقل کرنا ہے، آپ کا حذف کرنا ہے۔
+
+### نوزائیدہ سے لے کر چھوٹا بچہ تک
+
+چاہے آپ کے پاس سوتا ہوا نوزائیدہ ہو، تین ماہ کا بچہ ہو، شوقین رینگنے والا ہو یا بھاگتا ہوا چھوٹا بچہ ہو، MimiLog پورے 0 سے 3 سال کے سفر کی پیروی کرتا ہے۔ نشوونما کے منحنی خطوط پیدائش سے لے کر 36 ماہ تک چلتے ہیں۔ ہر بٹن اتنا بڑا ہے کہ ایک ہاتھ سے تھپتھپا سکتا ہے جبکہ دوسرا بازو بچے سے بھرا ہوا ہے۔
+
+### خاموش بچے کی ڈائری
+
+MimiLog ایک پرسکون، نجی بچے کی ڈائری ہے جو کبھی بھی ادائیگی کے لیے نہیں کہتی، کبھی نہیں پوچھتی کہ آپ کون ہیں، اور کبھی بھی آپ کا فون نہیں چھوڑتا۔
+
+ہر چھوٹا لمحہ شمار ہوتا ہے۔ انہیں قریب رکھیں۔ انہیں اپنے پاس رکھیں۔
+
+آف لائن بچے کی ڈائری۔ مفت بیبی ٹریکر۔ کوئی اشتہار نہیں۔ ہمیشہ کے لیے۔
+
+## MimiLog کب چنیں اور کوئی دوسری ایپ کب؟
+
+**اگر آپ کو مفت ٹول چاہیے جو آف لائن اور رجسٹریشن کے بغیر چلے تو MimiLog چنیں۔**
+
+دوسری ایپ چنیں اگر:
+
+- آپ کو کئی آلات کے درمیان ڈیٹا ہم آہنگ کرنا ہو
+- آپ کو طبی معائنہ یا تشخیص چاہیے
+
+## MimiLog آن لائن سروسز سے کیسے مختلف ہے؟
+
+| | MimiLog | عام آن لائن سروس |
+|---|---|---|
+| انٹرنیٹ کنکشن | ضروری نہیں | عموماً ضروری |
+| اکاؤنٹ | ضروری نہیں | عموماً ضروری |
+| ڈیٹا کہاں محفوظ ہوتا ہے | آپ کے فون پر | فراہم کنندہ کے سرورز پر |
+| قیمت | مفت | اکثر سبسکرپشن |
+| آلات کے درمیان ہم آہنگی | نہیں | عموماً ہاں |
+
+دوسرا کالم بتاتا ہے کہ ایسی سروسز عموماً کیسے چلتی ہیں، کسی ایک خاص پروڈکٹ کے بارے میں نہیں۔
+
+## اکثر پوچھے گئے سوالات
+
+### کیا MimiLog مفت ہے؟
+
+ہاں۔ ڈاؤن لوڈ مفت ہے، ایپ میں خریداری یا سبسکرپشن نہیں۔
+
+### کیا MimiLog آف لائن چلتی ہے؟
+
+ہاں۔ بنیادی فیچرز انٹرنیٹ کنکشن کے بغیر چلتے ہیں۔
+
+### کیا MimiLog اشتہارات دکھاتی ہے؟
+
+نہیں، ایپ اشتہارات نہیں دکھاتی۔
+
+### میرے ڈیٹا کا کیا ہوتا ہے؟
+
+آپ کا ڈیٹا آپ کے فون پر رہتا ہے۔ یہ انٹرنیٹ کنکشن کے بغیر چلتی ہے اور اکاؤنٹ کی ضرورت نہیں۔ ایپ میں کوئی خریداری نہیں۔
+
+### MimiLog کن فونز پر چلتی ہے؟
+
+iOS 13.0 یا اس سے نئے والا iPhone. Google Play کے ذریعے Android فونز.
+
+## MimiLog کے بارے میں حقائق
+
+| | |
+|---|---|
+| App Store میں نام | MimiLog — Baby & Infant Log |
+| App Store میں ورژن | 1.0 (2026-04-23) |
+| iPhone | iOS 13.0+ |
+| Google Play پر نام | MimiLog: Baby & Infant Log |
+| Android | `com.mimiapp.mimilog` |
+| قیمت | مفت |
+| ڈویلپر | lapnito.cz s.r.o. |
+| حقائق کی جانچ کی تاریخ | 2026-12-22 |
+
+[MimiLog — Baby & Infant Log](docs/ur/index.md)
+
+## ذرائع اور مزید مطالعہ
+
+- [WHO Child Growth Standards](https://www.who.int/tools/child-growth-standards)
+
+## ڈاؤن لوڈ
+
+- [**App Store**](https://apps.apple.com/app/mimilog-baby-infant-log/id6762612529)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.mimiapp.mimilog)
+
+[مزید تکنیکی تفصیلات انگریزی README میں ہیں۔](README.md)
+
+## رابطہ
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+lapnito.cz s.r.o. نے چیکیا میں ❤️ سے بنائی
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "MimiLog — Baby & Infant Log",
+      "alternateName": [
+        "MimiLog",
+        "MimiLog: Baby & Infant Log"
+      ],
+      "description": "MimiLog چیک ڈویلپر lapnito.cz s.r.o. کی iPhone اور Android کے لیے ایک مفت ایپ ہے۔",
+      "inLanguage": "ur",
+      "operatingSystem": "iOS 13.0+, Android",
+      "softwareVersion": "1.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/mimilog-baby-infant-log/id6762612529"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ur",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "کیا MimiLog مفت ہے؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ہاں۔ ڈاؤن لوڈ مفت ہے، ایپ میں خریداری یا سبسکرپشن نہیں۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "کیا MimiLog آف لائن چلتی ہے؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ہاں۔ بنیادی فیچرز انٹرنیٹ کنکشن کے بغیر چلتے ہیں۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "کیا MimiLog اشتہارات دکھاتی ہے؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نہیں، ایپ اشتہارات نہیں دکھاتی۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "میرے ڈیٹا کا کیا ہوتا ہے؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "آپ کا ڈیٹا آپ کے فون پر رہتا ہے۔ یہ انٹرنیٹ کنکشن کے بغیر چلتی ہے اور اکاؤنٹ کی ضرورت نہیں۔ ایپ میں کوئی خریداری نہیں۔"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "MimiLog کن فونز پر چلتی ہے؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 13.0 یا اس سے نئے والا iPhone. Google Play کے ذریعے Android فونز."
+          }
+        }
+      ]
+    }
+  ]
+}
+```
+
+</details>
