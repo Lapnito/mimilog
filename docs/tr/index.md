@@ -1,12 +1,126 @@
-# MimiLog: Baby & Infant Log
+# MimiLog - Bebek Günlüğü
 
-0–3 yaş için beslenme, uyku, bez, sağım, büyüme ve sıcaklık kaydı tutan ücretsiz çevrimdışı bebek günlüğü. Hesap ve reklam yok.
+## MimiLog nedir?
 
-- Google Play: https://play.google.com/store/apps/details?id=com.mimiapp.mimilog
-- App Store: https://apps.apple.com/us/app/mimilog-baby-infant-log/id6762612529
-- Package: `com.mimiapp.mimilog`
-- Developer: lapnito.cz s.r.o.
+MimiLog, Çek geliştirici lapnito.cz s.r.o. tarafından iPhone ve Android için yapılmış ücretsiz bir uygulamadır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur. Uygulama reklam göstermez. Verileriniz telefonunuzda kalır. Çevrimdışı bebek günlüğü. Ücretsiz, reklamsız, kayıtsız. Beslenme, uyku, büyüme.
 
-See the English master documentation for detailed verified facts and limitations.
+[**App Store**](https://apps.apple.com/app/mimilog-baby-infant-log/id6762612529) · [**Google Play**](https://play.google.com/store/apps/details?id=com.mimiapp.mimilog)
 
-[English documentation](../en/index.md)
+## MimiLog neler yapabilir?
+
+MimiLog, 0 ile 3 yaş arası çocuğunuz için ücretsiz çevrimdışı bir bebek günlüğüdür. Her beslenme, günlük uyku, bez değişimi, sütü emme, boy/kilo ölçümü ve ateş okuması telefonunuzda kalır. Reklamsız, kayıtsız, aboneliklsiz. Daima.
+
+Uygulama ebeveynler tarafından ebeveynler için yapılmıştır — saat 3'te para ödemen gereken şeyin son şey olduğu düşüncesiyle.
+
+### EBEVEYNLER NEDEN MIMILOG SEÇİYOR
+
+Daima ücretsiz. Uygulama içi satın almalar yok, premium özellikler yok, upsell ekranları yok.
+
+Reklamsız. Tek bir başlık değil, tek bir interstitial değil.
+
+Çevrimdışı. Uçakta, hastane bodrumunda, Wi-Fi olmayan her yerde çalışır.
+
+Kayıtsız. Uygulamayı açın ve on saniye içinde yazmaya başlayın.
+
+Tasarım gereği özel. Bebeğinizin verileri hiçbir zaman cihazınızdan ayrılmaz.
+
+Karanlık mod. Gece beslenmeleri sırasında gözlerinize nazik.
+
+Birden fazla bebek. İkizler veya yakın yaşlı kardeşler için mükemmel.
+
+### KAYDEDEBİLECEKLERİNİZ
+
+### BESLENME
+
+Hangi göğüsle başladığınızı hatırlayan emzirme zamanlayıcısı. Mililitrelerde şişe kaydı, anne sütü veya formüla. Kütleyin her kaşığı için sakin bir yer. Saat 22:00 ile 6:00 arasındaki gece beslenmeleri otomatik olarak tanınır.
+
+### UYKU
+
+Bir dokunuşla günlük uyku ve gece uyku. Bebeğiniz büyüdükçe adapte olan nazik bir uyku çizelgesi. Toplam günlük uyku, gece uyku ve sonraki uyanış — hepsi bir bakışta ve ücretsiz.
+
+### BEZ
+
+Çiş, bok veya her ikisi. Bir dokunuş ve bitti. Temiz bir günlük sayacı ve yenidoğanınızın ıslak bez sayısı minimum seviyenin altına düşerse nazik bir hatırlatma.
+
+### SÜTÜN EMİLMESİ
+
+Sol, sağ veya her iki taraf için sütü emme kaydı. Hacim, süre ve dakika başına çıkış — her oturum kişisel günlüğünüz kadar özel.
+
+### BÜYÜME VE SAĞ ELANI
+
+Ağırlık, boy ve baş çevresi WHO persentil eğrilerinde haritalaştırılmış — yerleşik, ücretsiz, paywall yok ve gizli dışa aktarım ücreti yok. Hipotermiden tehlikeli dereceye kadar yedi seviyeli ateş sınıflandırmasıyla tam bir bebek sıcaklık kaydı, artı bugünün okuması yükseliyor mu, düşüyor mu yoksa sabit mi kalıyor durumunu gösteren bir trend çizgisi.
+
+### DAHA FAZLA
+
+Banyo zamanı, doktor ziyaretleri, serbest notlar ve telefon yeniden başlatmayı atlatan paylaşılan zamanlayıcı. Günlük, haftalık ve aylık tam istatistikler. İkizler, kardeşler ve birden fazla bebek — her birinin kendi profili, veriler asla karışmaz.
+
+### ÖZELLİK VAADI
+
+Bebeğinizin verileri cihazınızda kalır. Her giriş yerel bir SQLite veritabanında saklanır, hiçbir zaman sunucularımızda değil — çünkü herhangi biri çalıştırmıyoruz. Analitik kütüphanesi yok. Reklam tanımlayıcıları yok. Gizli üçüncü taraf SDK'ları yok.
+
+Verilerinizi başka bir yere ihtiyaç duyduğunuzda, bunları CSV, Excel veya JSON olarak dosya yöneticisine aktarırsınız. Büyüme özetini çocuk doktoruna taşıyın. Bir haftalık beslenmeyi ortağınızla paylaşın. Bunlar sizin verileriniz — sizin tutmak için, taşımak için, silmek için.
+
+### YENİDOĞUNDAN TODDLERA KADAR
+
+Uyku halinde bir yenidoğun, kolik bir üç aylık, meraklı bir emecek veya koşan bir toddler olsun, MimiLog sizi doğumdan üç yıla kadar tüm yolculukta yönlendirecektir. Büyüme eğrileri doğumdan 36 aya kadar uzanır. Her düğme, diğer kol bebeğinizle doluyken tek elle tıklamak için yeterince büyük.
+
+### SESSIZ BEBEK GÜNLÜĞÜ
+
+MimiLog, ödeme talep etmeyen, kim olduğunuzu sormuyan ve asla telefonunuzu terk etmeyen sessiz, özel bir bebek günlüğüdür.
+
+Her an sayılı. Yakında tutun. Kendinizin tutun.
+
+Çevrimdışı bebek günlüğü. Ücretsiz bebek takibi. Reklamsız. Daima.
+
+## Ne zaman MimiLog, ne zaman başka bir uygulama seçilmeli?
+
+**Çevrimdışı ve kayıt olmadan çalışan ücretsiz bir araç istiyorsanız MimiLog uygulamasını seçin.**
+
+Şu durumlarda başka bir uygulama seçin:
+
+- verileri birden çok cihaz arasında eşitlemeniz gerekiyorsa
+- tıbbi muayene veya tanıya ihtiyacınız varsa
+
+## Sık sorulan sorular
+
+### MimiLog ücretsiz mi?
+
+Evet. İndirmesi ücretsizdir; uygulama içi satın alma ve abonelik yoktur.
+
+### MimiLog çevrimdışı çalışır mı?
+
+Evet. Temel özellikler internet bağlantısı olmadan çalışır.
+
+### MimiLog reklam gösterir mi?
+
+Hayır, uygulama reklam göstermez.
+
+### Verilerime ne olur?
+
+Verileriniz telefonunuzda kalır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur.
+
+### MimiLog hangi telefonlarda çalışır?
+
+iOS 13.0 veya üzeri sürüme sahip iPhone. Google Play üzerinden Android telefonlar.
+
+## MimiLog hakkında bilgiler
+
+| | |
+|---|---|
+| App Store'daki adı | MimiLog - Bebek Günlüğü |
+| App Store'daki sürüm | 1.0 (2026-04-23) |
+| iPhone | iOS 13.0+ |
+| Google Play'deki adı | MimiLog: Bebek Günlüğü |
+| Android | `com.mimiapp.mimilog` |
+| Fiyat | ücretsiz |
+| Geliştirici | lapnito.cz s.r.o. |
+| Bilgilerin kontrol tarihi | 2026-12-22 |
+
+## İndirme
+
+- [**App Store**](https://apps.apple.com/app/mimilog-baby-infant-log/id6762612529)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.mimiapp.mimilog)
+
+---
+
+[README: Türkçe](../../README.tr.md) · [Documentation (English)](../en/index.md) · [Facts (English)](../en/facts.md)
